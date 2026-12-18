@@ -2,6 +2,10 @@
 
 This workspace demonstrates **8 multi-agent architectures** across LangGraph, LangChain, OpenAI Agents SDK, CrewAI, and AutoGen using the latest pinned library releases. Every scenario uses **3 distinct agents** where **all 3 agents invoke tools** on a shared **Corporate Travel & Budget Concierge** domain.
 
+For detailed diagrams, agent definitions, and tool mappings for all 8 implementations, see [README_ARCHITECTURES.md](README_ARCHITECTURES.md).
+
+For detailed diagrams, agent definitions, and tool mappings for all 8 implementations, see [README_ARCHITECTURES.md](file:///Users/anya/Documents/OktaSkill/AIRAG/MultiAgents/README_ARCHITECTURES.md).
+
 ## Showcase Scripts
 
 | # | Script | Framework & Pattern | Runner |
