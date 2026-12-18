@@ -1,0 +1,19 @@
+# Latest pinned dependencies for LangGraph, LangChain, OpenAI Agents SDK, and AutoGen.
+# Python >=3.11 (Python 3.13 recommended for full workspace parity with CrewAI).
+# Note: CrewAI 1.15.53 is separated into requirements-crewai.txt because it requires openai<3
+# whereas openai-agents 0.28.0 requires openai>=3.48.0.
+
+langgraph==1.3.5
+langgraph-checkpoint==4.4.1
+langgraph-prebuilt==1.2.0
+langgraph-sdk==0.4.17
+langchain==1.7.0
+langchain-core==1.9.5
+langchain-openai==1.8.11
+openai-agents==0.28.0
+autogen-agentchat==0.7.5
+autogen-core==0.7.5
+autogen-ext[openai]==0.7.5
+openai==3.74.0
+pydantic==2.14.4
+python-dotenv==1.2.4
